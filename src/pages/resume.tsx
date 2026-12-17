@@ -12,7 +12,7 @@ import Footer from '@/components/Footer'
 import SEO from '@/components/SEO'
 import Head from 'next/head'
 import { trackCta } from '@/lib/analytics'
-import { Mail, Phone, Globe, Github, Linkedin, Download } from 'lucide-react'
+import { Mail, Globe, Github, Linkedin, Download } from 'lucide-react'
 
 // ───────────────────────── data ─────────────────────────
 
@@ -20,7 +20,7 @@ const objective =
   'Aspire to lead data-driven innovation by architecting scalable platforms, fostering engineering excellence, and aligning technology strategy with organizational growth and long-term vision.'
 
 const summary: string[] = [
-  'Co-Founder & CTO of Griffin AI Tech, building edge AI and computer-vision products that bring real-time awareness to physical spaces — senior care (InfiniPulse), retail (InfiniTraq), and hospitality (InfiniDine) — alongside consulting as Head of Data Engineering at Zgrow Solutions. Strategic Data Engineering Leader with a decade of experience driving enterprise-scale data platforms, architecture, and analytics modernization across diverse industries.',
+  'Co-Founder & CTO of Griffin AI, building edge AI and computer-vision products that bring real-time awareness to physical spaces — senior care (InfiniPulse), retail (InfiniTraq), and hospitality (InfiniDine) — alongside consulting as Head of Data Engineering at Zgrow Solutions. Strategic Data Engineering Leader with a decade of experience driving enterprise-scale data platforms, architecture, and analytics modernization across diverse industries.',
   'Leads and mentors cross-functional teams in building and managing data ingestion, ETL, and analytics platforms, ensuring strong data governance, data quality, observability, and operational excellence. Skilled in designing and maintaining data lakes, data warehouses, ML-ready datasets, and real-time analytics pipelines to support enterprise decision-making.',
   'Expert in implementing data quality frameworks, monitoring systems, and cost-optimized solutions to improve reliability, reduce latency, and enhance efficiency. Proficient in Spark, Hadoop, Kafka, Hudi, Hive, HBase, AWS (EMR, S3, Athena), Python, Spring Boot, Redis, and other modern data technologies. Recognized for combining technical depth with strategic vision to drive data-driven innovation and organizational growth.',
 ]
@@ -62,6 +62,7 @@ const education = [
 ]
 
 const talks: string[] = [
+  'Jury — MSME Idea Hackathon 6.0 (2026), Crescent Innovation and Incubation Council',
   "Jury — HackElite '25, SRM Institute of Science and Technology",
   'Guest of Honor — International Conference on Computer Communication & Power Systems, ICCCPS 2020',
   'Guest of Honor — Outcome Based Industry 4.0 at Sri Venkateswaraa College of Technology',
@@ -74,7 +75,6 @@ const openSource: string[] = [
 ]
 
 const personal = [
-  { label: 'Date of Birth', value: '3rd October 1991' },
   { label: 'Languages', value: 'English, Telugu, Tamil' },
   { label: 'Address', value: 'Chennai, India' },
 ]
@@ -97,14 +97,28 @@ type Experience = {
 const experience: Experience[] = [
   {
     period: "Nov '25 — Present",
-    company: 'Griffin AI Tech',
+    company: 'Griffin AI Tech Private Limited',
     location: 'Chennai, India',
     role: 'Co-Founder & CTO',
     stack: ['Edge AI', 'Computer Vision', 'Python'],
     blocks: [
       {
         bullets: [
-          'Co-founded Griffin AI Tech; lead product engineering across InfiniPulse (privacy-first senior-care sensing), InfiniTraq (retail intelligence), and InfiniDine (hospitality analytics) — edge AI and computer vision on one shared core.',
+          'Co-founded Griffin AI; lead product engineering across InfiniPulse (privacy-first senior-care sensing), InfiniTraq (retail intelligence), and InfiniDine (hospitality analytics) — edge AI and computer vision on one shared core.',
+        ],
+      },
+    ],
+  },
+  {
+    period: "Mar '26 — May '26",
+    company: 'Antler',
+    location: 'Singapore',
+    role: 'Entrepreneur in Residence',
+    stack: ['Founder', 'Venture'],
+    blocks: [
+      {
+        bullets: [
+          'Completed the Entrepreneur in Residence program at the world\u2019s day-zero investor — shaping ventures from first principles.',
         ],
       },
     ],
@@ -172,7 +186,7 @@ const experience: Experience[] = [
     ],
   },
   {
-    period: "Feb '19 — May '20",
+    period: "May '19 — May '20",
     company: 'Lomotif',
     location: 'Singapore',
     role: 'Data Engineer',
@@ -198,6 +212,20 @@ const experience: Experience[] = [
         bullets: [
           'Migrated an ad events tracker to Vert.x 3, achieving 50K QPS with optimized throughput using Kinesis and Lambda architecture; built a data lake on S3 integrated with real-time sources, developed PySpark jobs on EMR for analytics.',
           'Created a reporting tool with Spark (Scala) for attributions, and designed QuickSight dashboards using Athena to deliver actionable insights through visualization and advanced metrics.',
+        ],
+      },
+    ],
+  },
+  {
+    period: "Dec '17 — Mar '18",
+    company: 'Trakomatic',
+    location: 'Singapore',
+    role: 'Computer Vision Research Scientist Assistant',
+    stack: ['Computer Vision', 'Python', 'Facial Recognition'],
+    blocks: [
+      {
+        bullets: [
+          'Built data management and annotation features for a smart digital signage prototype with facial-recognition capabilities.',
         ],
       },
     ],
@@ -311,10 +339,6 @@ export default function ResumePage() {
               <li>
                 <Mail size={11} className="resume-contact-icon" aria-hidden="true" />
                 <a href="mailto:ethirajsrinivasan@gmail.com">ethirajsrinivasan@gmail.com</a>
-              </li>
-              <li>
-                <Phone size={11} className="resume-contact-icon" aria-hidden="true" />
-                <a href="tel:+919841153360">+91 98411 53360</a>
               </li>
               <li>
                 <Globe size={11} className="resume-contact-icon" aria-hidden="true" />

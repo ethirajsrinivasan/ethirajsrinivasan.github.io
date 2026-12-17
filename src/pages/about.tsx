@@ -18,14 +18,7 @@ import {
   Award,
   Mic,
   GraduationCap,
-  Laptop,
-  Tablet,
-  Smartphone,
-  Camera,
-  Watch,
-  Aperture,
 } from 'lucide-react'
-import type { LucideIcon } from 'lucide-react'
 
 type Experience = {
   period: string
@@ -38,6 +31,18 @@ type Experience = {
 
 const experience: Experience[] = [
   {
+    period: 'Nov 2025 — Present',
+    role: 'Co-Founder & CTO',
+    company: 'Griffin AI Tech Private Limited',
+    location: 'Chennai, India',
+    stack: ['Edge AI', 'NVIDIA Jetson', 'Computer Vision', 'Radar', 'Python', 'TypeScript', 'React Native'],
+    highlights: [
+      'Co-founded Griffin AI — ambient intelligence for the physical world. Lead product engineering across three products built on one edge-AI core: InfiniPulse (senior care), InfiniTraq (retail), and InfiniDine (hospitality).',
+      'InfiniPulse: a 24/7 senior-care companion using privacy-first RF sensing and on-device intelligence — no cameras, timely alerts, and voice check-ins for families and care teams.',
+      'InfiniTraq & InfiniDine: turn existing cameras into live operational intelligence — footfall, queue, and zone analytics for retail; table-level service timing and delay detection for restaurants.',
+    ],
+  },
+  {
     period: 'Mar 2026 — May 2026',
     role: 'Entrepreneur in Residence',
     company: 'Antler',
@@ -45,18 +50,6 @@ const experience: Experience[] = [
     stack: ['Founder', 'Venture'],
     highlights: [
       'Completed the Entrepreneur in Residence program at the world\u2019s day-zero investor — shaping ventures from first principles.',
-    ],
-  },
-  {
-    period: 'Nov 2025 — Present',
-    role: 'Co-Founder & CTO',
-    company: 'Griffin AI Tech',
-    location: 'Chennai, India',
-    stack: ['Edge AI', 'NVIDIA Jetson', 'Computer Vision', 'Radar', 'Python', 'TypeScript', 'React Native'],
-    highlights: [
-      'Co-founded Griffin AI Tech — ambient intelligence for the physical world. Lead product engineering across three products built on one edge-AI core: InfiniPulse (senior care), InfiniTraq (retail), and InfiniDine (hospitality).',
-      'InfiniPulse: a 24/7 senior-care companion using privacy-first RF sensing and on-device intelligence — no cameras, timely alerts, and voice check-ins for families and care teams.',
-      'InfiniTraq & InfiniDine: turn existing cameras into live operational intelligence — footfall, queue, and zone analytics for retail; table-level service timing and delay detection for restaurants.',
     ],
   },
   {
@@ -72,7 +65,7 @@ const experience: Experience[] = [
   },
   {
     period: 'Jan 2023 — Feb 2025',
-    role: 'Expert Engineer',
+    role: 'Expert Data Engineer',
     company: 'Shopee',
     location: 'Singapore',
     stack: ['Spark', 'Hadoop', 'Hudi', 'Hive', 'Kafka', 'HBase', 'Python', 'Redis', 'Docker', 'Spring Boot', 'Rails'],
@@ -110,7 +103,7 @@ const experience: Experience[] = [
     period: 'May 2018 — Jan 2019',
     role: 'Big Data & Analytics Engineer',
     company: 'Knorex',
-    location: 'Sunnyvale, CA',
+    location: 'Singapore',
     stack: ['Spark', 'Kinesis', 'Lambda', 'S3', 'Scala', 'Vert.x'],
     highlights: [
       'Migrated an ad-events tracker to Vert.x 3, achieving 50K QPS with a Kinesis + Lambda architecture; built a knowledge graph for customer segmentation.',
@@ -173,6 +166,10 @@ const awards = [
 
 const talks = [
   {
+    title: 'Jury, MSME Idea Hackathon 6.0 (2026)',
+    org: 'Crescent Innovation and Incubation Council',
+  },
+  {
     title: 'Jury, HackElite ’25',
     org: 'SRM Institute of Science and Technology',
   },
@@ -188,17 +185,6 @@ const talks = [
     title: 'Resource Person — Faculty Development Program on AI for Robotics',
     org: 'AICTE ATAL Academy, Sai Ram Engineering College',
   },
-]
-
-const gadgets: { name: string; icon: LucideIcon }[] = [
-  { name: 'MacBook Pro M2', icon: Laptop },
-  { name: 'iPad Pro', icon: Tablet },
-  { name: 'iPhone 12', icon: Smartphone },
-  { name: 'GoPro Hero 11', icon: Camera },
-  { name: 'Kindle', icon: BookOpen },
-  { name: 'Apple Watch SE', icon: Watch },
-  { name: 'Sony α7 IV', icon: Camera },
-  { name: '200–600mm Lens', icon: Aperture },
 ]
 
 const books = [
@@ -263,7 +249,7 @@ export default function About() {
                   today. I'm currently
                   Co-Founder &amp; CTO of{' '}
                   <a
-                    href="https://griffinai.sh"
+                    href="https://griffinai.sh/company.html"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="link-underline text-ink-900 font-medium"
@@ -492,46 +478,6 @@ export default function About() {
                       </a>
                     </li>
                   ))}
-                </ul>
-              </div>
-            </FadeUp>
-          </div>
-        </section>
-
-        {/* ───────────── Gadgets ───────────── */}
-        <section className="relative section-y-sm border-t border-ink-100 bg-paper-warm">
-          <div className="container-wide">
-            <FadeUp className="grid md:grid-cols-12 gap-10 items-start">
-              <div className="md:col-span-4 space-y-4">
-                <div className="space-y-3">
-                  <h2 className="eyebrow">Daily Carry</h2>
-                  <h3 className="h-display text-3xl md:text-4xl text-balance">
-                    Gadgets I <span className="italic">use</span>.
-                  </h3>
-                </div>
-                <p className="text-sm text-ink-500 max-w-sm">
-                  Tools that earn a place in my bag — no sponsored links, just what I actually reach for.
-                </p>
-              </div>
-
-              <div className="md:col-span-8">
-                <ul className="grid grid-cols-2 sm:grid-cols-4 gap-px bg-ink-100 border border-ink-100 rounded-2xl overflow-hidden">
-                  {gadgets.map((g) => {
-                    const Icon = g.icon
-                    return (
-                      <li
-                        key={g.name}
-                        className="group flex flex-col items-center justify-center gap-2.5 bg-paper px-3 py-5 sm:py-6 text-center transition-colors hover:bg-paper-warm"
-                      >
-                        <span className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-ink-100 text-ink-600 transition-colors group-hover:bg-ink-900 group-hover:text-paper">
-                          <Icon size={18} strokeWidth={1.5} aria-hidden="true" />
-                        </span>
-                        <p className="text-xs font-medium text-ink-700 leading-snug group-hover:text-ink-900 transition-colors">
-                          {g.name}
-                        </p>
-                      </li>
-                    )
-                  })}
                 </ul>
               </div>
             </FadeUp>
