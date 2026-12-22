@@ -20,7 +20,7 @@ const objective =
   'Aspire to lead data-driven innovation by architecting scalable platforms, fostering engineering excellence, and aligning technology strategy with organizational growth and long-term vision.'
 
 const summary: string[] = [
-  'Co-Founder & CTO of Griffin AI, building edge AI products — privacy-first RF sensing and computer vision — that bring real-time awareness to physical spaces — senior care (InfiniPulse), retail (InfiniTraq), and hospitality (InfiniDine) — alongside consulting as Head of Data Engineering at Zgrow Solutions. Strategic Data Engineering Leader with a decade of experience driving enterprise-scale data platforms, architecture, and analytics modernization across diverse industries.',
+  'Co-Founder & CTO of Griffin AI, building edge AI and computer-vision products that bring real-time awareness to physical spaces — senior care (InfiniPulse), retail (InfiniTraq), and hospitality (InfiniDine) — alongside consulting as Head of Data Engineering at Zgrow Solutions. Strategic Data Engineering Leader with a decade of experience driving enterprise-scale data platforms, architecture, and analytics modernization across diverse industries.',
   'Leads and mentors cross-functional teams in building and managing data ingestion, ETL, and analytics platforms, ensuring strong data governance, data quality, observability, and operational excellence. Skilled in designing and maintaining data lakes, data warehouses, ML-ready datasets, and real-time analytics pipelines to support enterprise decision-making.',
   'Expert in implementing data quality frameworks, monitoring systems, and cost-optimized solutions to improve reliability, reduce latency, and enhance efficiency. Proficient in Spark, Hadoop, Kafka, Hudi, Hive, HBase, AWS (EMR, S3, Athena), Python, Spring Boot, Redis, and other modern data technologies. Recognized for combining technical depth with strategic vision to drive data-driven innovation and organizational growth.',
 ]
@@ -100,13 +100,11 @@ const experience: Experience[] = [
     company: 'Griffin AI Tech Private Limited',
     location: 'Chennai, India',
     role: 'Co-Founder & CTO',
-    stack: ['Edge AI', 'NVIDIA Jetson', 'Computer Vision', 'Radar', 'Python', 'TypeScript', 'React Native'],
+    stack: ['Edge AI', 'Computer Vision', 'Python'],
     blocks: [
       {
         bullets: [
-          'Co-founded Griffin AI; lead product engineering across InfiniPulse (senior care), InfiniTraq (retail), and InfiniDine (hospitality) — three products on one shared edge-AI core.',
-          'InfiniPulse: a 24/7 senior-care companion using privacy-first RF (radar) sensing and on-device intelligence — no cameras, timely alerts, and voice check-ins for families and care teams.',
-          'InfiniTraq & InfiniDine: turn existing cameras into live operational intelligence — footfall, queue, and zone analytics for retail; table-level service timing and delay detection for restaurants.',
+          'Co-founded Griffin AI; lead product engineering across InfiniPulse (privacy-first senior-care sensing), InfiniTraq (retail intelligence), and InfiniDine (hospitality analytics) — edge AI and computer vision on one shared core.',
         ],
       },
     ],
